@@ -1,0 +1,209 @@
+customer_id,first_name,last_name,email,phone,city,country
+1,Emily,Johnson,emily.johnson@x.dummyjson.com,+81 965-431-3024,Phoenix,United States
+2,Michael,Williams,michael.williams@x.dummyjson.com,+49 258-627-6644,Houston,United States
+3,Sophia,Brown,sophia.brown@x.dummyjson.com,+81 210-652-2785,Washington,United States
+4,James,Davis,james.davis@x.dummyjson.com,+49 614-958-9364,Seattle,United States
+5,Emma,Miller,emma.miller@x.dummyjson.com,+91 759-776-1614,Jacksonville,United States
+6,Olivia,Wilson,olivia.wilson@x.dummyjson.com,+91 607-295-6448,Fort Worth,United States
+7,Alexander,Jones,alexander.jones@x.dummyjson.com,+61 260-824-4986,Indianapolis,United States
+8,Ava,Taylor,ava.taylor@x.dummyjson.com,+1 458-853-7877,Fort Worth,United States
+9,Ethan,Martinez,ethan.martinez@x.dummyjson.com,+92 933-608-5081,San Antonio,United States
+10,Isabella,Anderson,isabella.anderson@x.dummyjson.com,+49 770-658-4885,New York,United States
+11,Liam,Garcia,liam.garcia@x.dummyjson.com,+92 870-217-6201,Denver,United States
+12,Mia,Rodriguez,mia.rodriguez@x.dummyjson.com,+49 989-461-8403,Jacksonville,United States
+13,Noah,Hernandez,noah.hernandez@x.dummyjson.com,+49 393-605-6968,New York,United States
+14,Charlotte,Lopez,charlotte.lopez@x.dummyjson.com,+44 373-953-5028,Columbus,United States
+15,William,Gonzalez,william.gonzalez@x.dummyjson.com,+81 905-252-7319,San Jose,United States
+16,Avery,Perez,avery.perez@x.dummyjson.com,+61 731-431-3457,Columbus,United States
+17,Evelyn,Sanchez,evelyn.sanchez@x.dummyjson.com,+1 623-880-6871,San Diego,United States
+18,Logan,Torres,logan.torres@x.dummyjson.com,+81 507-434-8733,Columbus,United States
+19,Abigail,Rivera,abigail.rivera@x.dummyjson.com,+91 228-363-7806,Chicago,United States
+20,Jackson,Evans,jackson.evans@x.dummyjson.com,+44 468-628-6686,New York,United States
+21,Madison,Collins,madison.collins@x.dummyjson.com,+81 259-957-5711,Philadelphia,United States
+22,Elijah,Stewart,elijah.stewart@x.dummyjson.com,+44 468-357-7872,Columbus,United States
+23,Chloe,Morales,chloe.morales@x.dummyjson.com,+92 468-541-7133,Dallas,United States
+24,Mateo,Nguyen,mateo.nguyen@x.dummyjson.com,+1 341-597-6694,Columbus,United States
+25,Harper,Kelly,harper.kelly@x.dummyjson.com,+92 518-863-2863,Philadelphia,United States
+26,Evelyn,Gonzalez,evelyn.gonzalez@x.dummyjson.com,+61 708-508-4638,Dallas,United States
+27,Daniel,Cook,daniel.cook@x.dummyjson.com,+44 254-761-6843,Los Angeles,United States
+28,Lily,Lee,lily.lee@x.dummyjson.com,+1 808-757-9867,Phoenix,United States
+29,Henry,Hill,henry.hill@x.dummyjson.com,+1 240-833-4680,Indianapolis,United States
+30,Addison,Wright,addison.wright@x.dummyjson.com,+1 514-384-3300,San Francisco,United States
+31,Gabriel,Adams,gabriel.adams@x.dummyjson.com,+91 936-400-4116,Charlotte,United States
+32,Natalie,Harris,natalie.harris@x.dummyjson.com,+49 584-501-9302,San Jose,United States
+33,Carter,Baker,carter.baker@x.dummyjson.com,+49 787-512-9117,Denver,United States
+34,Sofia,Mitchell,sofia.mitchell@x.dummyjson.com,+92 957-686-6804,San Francisco,United States
+35,Jack,Ward,jack.ward@x.dummyjson.com,+91 857-765-4373,Phoenix,United States
+36,Harper,Turner,harper.turner@x.dummyjson.com,+49 980-340-5333,Dallas,United States
+37,Mason,Parker,mason.parker@x.dummyjson.com,+61 837-389-4095,Seattle,United States
+38,Aria,Roberts,aria.roberts@x.dummyjson.com,+61 411-514-5320,Seattle,United States
+39,Lucas,Gray,lucas.gray@x.dummyjson.com,+44 687-435-7119,Houston,United States
+40,Ella,Adams,ella.adams@x.dummyjson.com,+1 450-865-6061,Washington,United States
+41,Evan,Reed,evan.reed@x.dummyjson.com,+61 932-569-4853,San Antonio,United States
+42,Avery,Carter,avery.carter@x.dummyjson.com,+44 254-655-6112,San Diego,United States
+43,Benjamin,Foster,benjamin.foster@x.dummyjson.com,+61 333-911-3476,San Diego,United States
+44,Scarlett,Wright,scarlett.wright@x.dummyjson.com,+1 599-432-3048,Phoenix,United States
+45,Lincoln,Kelly,lincoln.kelly@x.dummyjson.com,+49 680-666-9673,Columbus,United States
+46,Hannah,Robinson,hannah.robinson@x.dummyjson.com,+92 556-625-4398,Phoenix,United States
+47,Nicholas,Bailey,nicholas.bailey@x.dummyjson.com,+49 212-856-4272,Chicago,United States
+48,Luna,Russell,luna.russell@x.dummyjson.com,+91 730-486-3735,San Diego,United States
+49,Jacob,Cooper,jacob.cooper@x.dummyjson.com,+91 322-775-7582,Columbus,United States
+50,Stella,Hughes,stella.hughes@x.dummyjson.com,+92 378-326-3439,Jacksonville,United States
+51,Eli,Bennett,eli.bennett@x.dummyjson.com,+1 465-379-7226,Jacksonville,United States
+52,Grace,Perry,grace.perry@x.dummyjson.com,+49 550-430-8269,Seattle,United States
+53,Lucas,Gordon,lucas.gordon@x.dummyjson.com,+81 367-320-4960,Los Angeles,United States
+54,Ava,Harrison,ava.harrison@x.dummyjson.com,+44 926-778-4653,San Antonio,United States
+55,Owen,Fisher,owen.fisher@x.dummyjson.com,+49 328-635-8057,Chicago,United States
+56,Samantha,Howard,samantha.howard@x.dummyjson.com,+91 458-289-9756,Austin,United States
+57,Nathan,Dixon,nathan.dixon@x.dummyjson.com,+44 540-488-4436,Columbus,United States
+58,Bella,Grant,bella.grant@x.dummyjson.com,+92 896-206-1901,Dallas,United States
+59,Ethan,Fletcher,ethan.fletcher@x.dummyjson.com,+1 251-564-2643,Dallas,United States
+60,Lillian,Simmons,lillian.simmons@x.dummyjson.com,+61 857-625-2029,Phoenix,United States
+61,Mason,Pearson,mason.pearson@x.dummyjson.com,+1 394-401-1757,Phoenix,United States
+62,Leah,Henderson,leah.henderson@x.dummyjson.com,+91 453-220-4258,Austin,United States
+63,Logan,Lawson,logan.lawson@x.dummyjson.com,+1 750-526-9455,Chicago,United States
+64,Avery,Barnes,avery.barnes@x.dummyjson.com,+91 207-801-7417,Philadelphia,United States
+65,Caleb,Perkins,caleb.perkins@x.dummyjson.com,+81 351-413-9369,Los Angeles,United States
+66,Aria,Ferguson,aria.ferguson@x.dummyjson.com,+44 434-406-8551,San Diego,United States
+67,Gabriel,Hayes,gabriel.hayes@x.dummyjson.com,+61 386-511-8949,San Jose,United States
+68,Layla,Sullivan,layla.sullivan@x.dummyjson.com,+92 657-388-7474,Denver,United States
+69,Christopher,West,christopher.west@x.dummyjson.com,+49 968-571-2475,Denver,United States
+70,Zoe,Nicholson,zoe.nicholson@x.dummyjson.com,+49 638-976-6904,Jacksonville,United States
+71,Nolan,Bryant,nolan.bryant@x.dummyjson.com,+44 618-916-5243,Jacksonville,United States
+72,Victoria,McDonald,victoria.mcdonald@x.dummyjson.com,+91 624-944-2089,Austin,United States
+73,Max,Russell,max.russell@x.dummyjson.com,+44 663-850-4302,Chicago,United States
+74,Penelope,Harper,penelope.harper@x.dummyjson.com,+44 907-679-1302,Charlotte,United States
+75,Ryan,Graham,ryan.graham@x.dummyjson.com,+92 260-518-7256,San Antonio,United States
+76,Madeline,Simpson,madeline.simpson@x.dummyjson.com,+44 371-964-4017,Los Angeles,United States
+77,Jonathan,Pierce,jonathan.pierce@x.dummyjson.com,+61 456-307-5568,San Diego,United States
+78,Eleanor,Tyler,eleanor.tyler@x.dummyjson.com,+1 232-621-9938,San Antonio,United States
+79,Isaac,Lawrence,isaac.lawrence@x.dummyjson.com,+81 693-260-7234,Austin,United States
+80,Hazel,Gardner,hazel.gardner@x.dummyjson.com,+91 688-478-9459,New York,United States
+81,Austin,Hudson,austin.hudson@x.dummyjson.com,+81 405-412-4250,Los Angeles,United States
+82,Lillian,Bishop,lillian.bishop@x.dummyjson.com,+92 538-589-5885,Jacksonville,United States
+83,Dylan,Wells,dylan.wells@x.dummyjson.com,+49 659-638-1106,Philadelphia,United States
+84,Aaliyah,Hanson,aaliyah.hanson@x.dummyjson.com,+1 275-501-1119,Philadelphia,United States
+85,Cameron,Burke,cameron.burke@x.dummyjson.com,+1 976-686-7996,Denver,United States
+86,Nora,Mills,nora.mills@x.dummyjson.com,+44 767-262-6860,San Jose,United States
+87,Hunter,Gordon,hunter.gordon@x.dummyjson.com,+1 986-988-5297,Charlotte,United States
+88,Aubrey,Wagner,aubrey.wagner@x.dummyjson.com,+81 285-568-5834,Phoenix,United States
+89,Brayden,Fleming,brayden.fleming@x.dummyjson.com,+1 404-382-1778,Jacksonville,United States
+90,Scarlett,Bowman,scarlett.bowman@x.dummyjson.com,+44 928-549-7517,New York,United States
+91,Levi,Hicks,levi.hicks@x.dummyjson.com,+92 931-753-3850,Phoenix,United States
+92,Autumn,Gomez,autumn.gomez@x.dummyjson.com,+1 340-455-2897,Dallas,United States
+93,Julian,Newton,julian.newton@x.dummyjson.com,+92 865-328-8737,Fort Worth,United States
+94,Ruby,Andrews,ruby.andrews@x.dummyjson.com,+1 343-203-7912,Dallas,United States
+95,Miles,Stevenson,miles.stevenson@x.dummyjson.com,+49 708-659-4394,Charlotte,United States
+96,Aurora,Lawson,aurora.lawson@x.dummyjson.com,+92 802-452-4192,Dallas,United States
+97,Oscar,Powers,oscar.powers@x.dummyjson.com,+61 929-572-1408,Charlotte,United States
+98,Clara,Berry,clara.berry@x.dummyjson.com,+1 390-831-5172,Seattle,United States
+99,Gavin,Stanley,gavin.stanley@x.dummyjson.com,+44 466-358-6026,Houston,United States
+100,Lila,Hudson,lila.hudson@x.dummyjson.com,+91 697-236-1544,Chicago,United States
+101,Alice,Smith,alice.smith@x.dummyjson.com,+61 611-556-8989,Houston,United States
+102,John,Doe,john.doe@x.dummyjson.com,+44 242-757-6754,Fort Worth,United States
+103,Emily,Brown,emily.brown@x.dummyjson.com,+61 875-999-8871,Houston,United States
+104,Michael,Johnson,michael.johnson@x.dummyjson.com,+92 290-825-4767,Phoenix,United States
+105,Emma,Wilson,emma.wilson@x.dummyjson.com,+49 933-975-3236,New York,United States
+106,David,Martinez,david.martinez@x.dummyjson.com,+1 846-350-3024,Seattle,United States
+107,Olivia,Anderson,olivia.anderson@x.dummyjson.com,+44 952-688-2836,Houston,United States
+108,James,Garcia,james.garcia@x.dummyjson.com,+1 958-844-1106,Washington,United States
+109,Sophia,Jones,sophia.jones@x.dummyjson.com,+92 230-523-9981,Phoenix,United States
+110,Daniel,Taylor,daniel.taylor@x.dummyjson.com,+92 944-656-6731,San Francisco,United States
+111,Isabella,Jackson,isabella.jackson@x.dummyjson.com,+44 398-882-4460,Charlotte,United States
+112,Alexander,Hernandez,alexander.hernandez@x.dummyjson.com,+49 410-245-8608,Dallas,United States
+113,Mia,Miller,mia.miller@x.dummyjson.com,+1 484-466-3879,Denver,United States
+114,Ethan,Thompson,ethan.thompson@x.dummyjson.com,+1 872-403-3499,Dallas,United States
+115,Charlotte,Davis,charlotte.davis@x.dummyjson.com,+91 908-214-6224,Fort Worth,United States
+116,William,Lopez,william.lopez@x.dummyjson.com,+49 254-368-2317,Washington,United States
+117,Amelia,Perez,amelia.perez@x.dummyjson.com,+49 751-988-9521,New York,United States
+118,Benjamin,Wilson,benjamin.wilson@x.dummyjson.com,+91 482-329-9835,Philadelphia,United States
+119,Liam,Gonzalez,liam.gonzalez@x.dummyjson.com,+1 803-794-6247,Columbus,United States
+120,Evelyn,Walker,evelyn.walker@x.dummyjson.com,+44 478-401-7533,Phoenix,United States
+121,Ava,Harris,ava.harris@x.dummyjson.com,+44 422-227-6412,San Antonio,United States
+122,Liam,Smith,liam.smith@x.dummyjson.com,+44 293-526-4966,Jacksonville,United States
+123,Harper,King,harper.king@x.dummyjson.com,+92 865-719-5676,Phoenix,United States
+124,Noah,Lewis,noah.lewis@x.dummyjson.com,+61 396-867-4229,Denver,United States
+125,Logan,Lee,logan.lee@x.dummyjson.com,+92 231-690-1885,Los Angeles,United States
+126,Avery,Scott,avery.scott@x.dummyjson.com,+91 965-669-9087,New York,United States
+127,Mason,Wright,mason.wright@x.dummyjson.com,+61 251-806-5947,Indianapolis,United States
+128,Grace,Green,grace.green@x.dummyjson.com,+91 339-788-2388,Los Angeles,United States
+129,Lucas,Allen,lucas.allen@x.dummyjson.com,+61 831-566-3134,Jacksonville,United States
+130,Chloe,Roberts,chloe.roberts@x.dummyjson.com,+44 900-399-5847,San Jose,United States
+131,Jackson,Morales,jackson.morales@x.dummyjson.com,+1 685-561-9154,Austin,United States
+132,Zoe,Bennett,zoe.bennett@x.dummyjson.com,+44 944-423-6651,San Jose,United States
+133,Carter,Rivera,carter.rivera@x.dummyjson.com,+92 500-957-1453,Phoenix,United States
+134,Nora,Russell,nora.russell@x.dummyjson.com,+81 415-979-9594,Charlotte,United States
+135,Elijah,Cruz,elijah.cruz@x.dummyjson.com,+1 613-532-2557,Seattle,United States
+136,Madison,Stewart,madison.stewart@x.dummyjson.com,+61 455-829-5048,Indianapolis,United States
+137,Gabriel,Bailey,gabriel.bailey@x.dummyjson.com,+91 970-512-5684,Philadelphia,United States
+138,Lily,Torres,lily.torres@x.dummyjson.com,+91 610-954-3059,Chicago,United States
+139,Elijah,Hill,elijah.hill@x.dummyjson.com,+91 906-692-9655,Los Angeles,United States
+140,Hannah,Howard,hannah.howard@x.dummyjson.com,+1 884-326-8478,Indianapolis,United States
+141,Owen,Sullivan,owen.sullivan@x.dummyjson.com,+91 438-781-6749,Charlotte,United States
+142,Aria,Parker,aria.parker@x.dummyjson.com,+91 762-847-6884,Phoenix,United States
+143,Grayson,Coleman,grayson.coleman@x.dummyjson.com,+61 238-607-2286,San Francisco,United States
+144,Ella,Cook,ella.cook@x.dummyjson.com,+91 736-763-5452,Fort Worth,United States
+145,Luke,Cooper,luke.cooper@x.dummyjson.com,+61 347-869-6758,San Antonio,United States
+146,Leah,Hughes,leah.hughes@x.dummyjson.com,+1 935-838-3386,Indianapolis,United States
+147,Henry,Turner,henry.turner@x.dummyjson.com,+1 374-470-5082,Philadelphia,United States
+148,Aurora,Barnes,aurora.barnes@x.dummyjson.com,+91 403-842-9683,New York,United States
+149,Wyatt,Perry,wyatt.perry@x.dummyjson.com,+81 370-801-1294,Charlotte,United States
+150,Stella,Morris,stella.morris@x.dummyjson.com,+1 202-954-5884,San Diego,United States
+151,Nathan,Reed,nathan.reed@x.dummyjson.com,+1 448-642-4577,Los Angeles,United States
+152,Paisley,Bell,paisley.bell@x.dummyjson.com,+81 744-537-2238,San Diego,United States
+153,Christian,Perez,christian.perez@x.dummyjson.com,+91 223-371-4471,Chicago,United States
+154,Bella,Gonzalez,bella.gonzalez@x.dummyjson.com,+81 213-723-5694,Jacksonville,United States
+155,Nicholas,Edwards,nicholas.edwards@x.dummyjson.com,+44 983-891-6014,Chicago,United States
+156,Mila,Hernandez,mila.hernandez@x.dummyjson.com,+49 893-855-2896,Seattle,United States
+157,Aaron,Cook,aaron.cook@x.dummyjson.com,+81 362-539-6973,Phoenix,United States
+158,Aubrey,Gutierrez,aubrey.gutierrez@x.dummyjson.com,+92 881-268-9845,Philadelphia,United States
+159,Eli,Ward,eli.ward@x.dummyjson.com,+92 770-978-9439,Columbus,United States
+160,Claire,Foster,claire.foster@x.dummyjson.com,+81 570-848-1400,San Jose,United States
+161,James,Gonzales,james.gonzales@x.dummyjson.com,+92 970-896-7544,Seattle,United States
+162,Mateo,Bennett,mateo.bennett@x.dummyjson.com,+91 232-996-1168,Jacksonville,United States
+163,Julian,James,julian.james@x.dummyjson.com,+92 871-230-2864,Charlotte,United States
+164,Addison,Ward,addison.ward@x.dummyjson.com,+1 248-875-1802,San Francisco,United States
+165,Leo,Rivera,leo.rivera@x.dummyjson.com,+44 625-386-6730,Fort Worth,United States
+166,Elena,Long,elena.long@x.dummyjson.com,+91 697-839-3216,San Jose,United States
+167,Evan,Wright,evan.wright@x.dummyjson.com,+92 329-343-8617,San Jose,United States
+168,Luna,Perez,luna.perez@x.dummyjson.com,+92 202-261-2116,San Diego,United States
+169,Jaxon,Barnes,jaxon.barnes@x.dummyjson.com,+92 263-713-5362,Indianapolis,United States
+170,Penelope,King,penelope.king@x.dummyjson.com,+44 802-959-3104,Los Angeles,United States
+171,Connor,Baker,connor.baker@x.dummyjson.com,+49 638-260-8907,Indianapolis,United States
+172,Ariana,Ross,ariana.ross@x.dummyjson.com,+61 393-553-7155,Chicago,United States
+173,Asher,Scott,asher.scott@x.dummyjson.com,+81 469-421-7639,Dallas,United States
+174,Sadie,Morales,sadie.morales@x.dummyjson.com,+61 203-600-1121,Seattle,United States
+175,Gabriel,Mitchell,gabriel.mitchell@x.dummyjson.com,+81 861-548-2844,Charlotte,United States
+176,Aaliyah,Martinez,aaliyah.martinez@x.dummyjson.com,+91 862-924-5336,New York,United States
+177,Xavier,Wright,xavier.wright@x.dummyjson.com,+91 561-239-9006,Jacksonville,United States
+178,Savannah,Gomez,savannah.gomez@x.dummyjson.com,+92 242-841-6772,Austin,United States
+179,Tyler,Davis,tyler.davis@x.dummyjson.com,+92 633-378-5551,Columbus,United States
+180,Aurora,Rodriguez,aurora.rodriguez@x.dummyjson.com,+61 393-225-2755,Chicago,United States
+181,Brandon,Collins,brandon.collins@x.dummyjson.com,+91 994-732-2700,Dallas,United States
+182,Ellie,Stewart,ellie.stewart@x.dummyjson.com,+1 901-445-7668,Philadelphia,United States
+183,Cameron,Perez,cameron.perez@x.dummyjson.com,+91 275-868-7103,San Jose,United States
+184,Natalie,Price,natalie.price@x.dummyjson.com,+91 273-928-7633,Washington,United States
+185,Henry,Adams,henry.adams@x.dummyjson.com,+61 715-487-1979,Dallas,United States
+186,Harper,Garcia,harper.garcia@x.dummyjson.com,+92 230-235-4683,Los Angeles,United States
+187,Zachary,Lee,zachary.lee@x.dummyjson.com,+61 382-295-6973,Dallas,United States
+188,Aria,Flores,aria.flores@x.dummyjson.com,+61 415-771-8232,Indianapolis,United States
+189,Tristan,Scott,tristan.scott@x.dummyjson.com,+44 401-329-9855,San Diego,United States
+190,Leah,Gutierrez,leah.gutierrez@x.dummyjson.com,+1 300-470-3376,Denver,United States
+191,Layla,Young,layla.young@x.dummyjson.com,+44 224-805-7678,Houston,United States
+192,Nolan,Gonzalez,nolan.gonzalez@x.dummyjson.com,+49 666-608-6933,San Francisco,United States
+193,Hazel,Evans,hazel.evans@x.dummyjson.com,+92 319-405-4110,Dallas,United States
+194,Brayden,Hill,brayden.hill@x.dummyjson.com,+61 371-853-2857,Austin,United States
+195,Violet,Roberts,violet.roberts@x.dummyjson.com,+49 724-357-9329,San Jose,United States
+196,Lucas,Ramirez,lucas.ramirez@x.dummyjson.com,+92 745-454-8374,San Francisco,United States
+197,Eleanor,Collins,eleanor.collins@x.dummyjson.com,+44 353-303-4041,Phoenix,United States
+198,Max,Parker,max.parker@x.dummyjson.com,+81 250-310-5486,Washington,United States
+199,Vivian,Carter,vivian.carter@x.dummyjson.com,+92 237-734-8586,Indianapolis,United States
+200,Adrian,Flores,adrian.flores@x.dummyjson.com,+61 524-858-7351,New York,United States
+201,Maya,Reed,maya.reed@x.dummyjson.com,+92 291-415-7257,Seattle,United States
+202,Caleb,Nelson,caleb.nelson@x.dummyjson.com,+91 820-504-1614,Philadelphia,United States
+203,Nova,Cooper,nova.cooper@x.dummyjson.com,+49 292-569-8252,Los Angeles,United States
+204,Mateo,Perez,mateo.perez@x.dummyjson.com,+44 704-302-8113,Jacksonville,United States
+205,Aubrey,Garcia,aubrey.garcia@x.dummyjson.com,+1 470-576-9130,Los Angeles,United States
+206,Elena,Baker,elena.baker@x.dummyjson.com,+49 978-346-6960,San Francisco,United States
+207,Jace,Smith,jace.smith@x.dummyjson.com,+1 634-923-7779,Seattle,United States
+208,Samantha,Martinez,samantha.martinez@x.dummyjson.com,+49 493-402-2473,Los Angeles,United States

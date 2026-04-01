@@ -1,0 +1,7 @@
+{
+  "batch_id": "batch_08_freshness_issue",
+  "source": "dummyjson_ecommerce",
+  "expected_loaded_at": "2026-03-12T08:00:00",
+  "actual_loaded_at": "2026-03-10T08:00:00",
+  "status": "stale"
+}
